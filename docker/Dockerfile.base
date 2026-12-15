@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/erlang:48b872f@sha256:c70b1ad5b0039e026eaf0cabed781d483c4f3b201522b9640c5616b21d018b91
+FROM ghcr.io/cyber-dojo-languages/erlang:48b872f@sha256:5e040b7e09ccb61d46cb48e543451093443cb517519b68a01380d3daf9a22205
 LABEL maintainer=jon@jaggersoft.com
 
 RUN apt-get install --yes make
